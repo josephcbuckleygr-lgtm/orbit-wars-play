@@ -115,8 +115,8 @@ const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"e
 const GODOT_THREADS_ENABLED = false;
 const engine = new Engine(GODOT_CONFIG);
 /* split-pack loader */
-const PCK_PARTS = [["index.pck.0", 41943040], ["index.pck.1", 41943040], ["index.pck.2", 41943040], ["index.pck.3", 41943040], ["index.pck.4", 41943040], ["index.pck.5", 37256452]];
-const PCK_TOTAL = 246971652;
+const PCK_PARTS = [["index.pck.0", 41943040], ["index.pck.1", 41943040], ["index.pck.2", 41943040], ["index.pck.3", 41943040], ["index.pck.4", 41943040], ["index.pck.5", 37251748]];
+const PCK_TOTAL = 246966948;
 const basePreload = engine.preloadFile.bind(engine);
 engine.preloadFile = function (file, path) {
 	if (file !== 'index.pck') {
